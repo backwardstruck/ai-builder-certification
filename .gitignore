@@ -12,3 +12,7 @@
 sim_runs/
 gemini_summary*
 private/
+# Each output folder also writes its own "*" .gitignore, so a custom --out
+# path stays untracked too. These patterns match at any depth.
+**/sim_runs/
+**/private/
